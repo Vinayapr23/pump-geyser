@@ -1,0 +1,14 @@
+/Users/vinayaprasadr/Desktop/quic-spy/target/release/deps/serde-54876d08a9520e49.d: /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/vinayaprasadr/Desktop/quic-spy/target/release/build/serde-4599f5b50d232fa1/out/private.rs
+
+/Users/vinayaprasadr/Desktop/quic-spy/target/release/deps/libserde-54876d08a9520e49.rlib: /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/vinayaprasadr/Desktop/quic-spy/target/release/build/serde-4599f5b50d232fa1/out/private.rs
+
+/Users/vinayaprasadr/Desktop/quic-spy/target/release/deps/libserde-54876d08a9520e49.rmeta: /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/vinayaprasadr/Desktop/quic-spy/target/release/build/serde-4599f5b50d232fa1/out/private.rs
+
+/Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/vinayaprasadr/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/vinayaprasadr/Desktop/quic-spy/target/release/build/serde-4599f5b50d232fa1/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/vinayaprasadr/Desktop/quic-spy/target/release/build/serde-4599f5b50d232fa1/out

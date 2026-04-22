@@ -1,0 +1,1 @@
+{"rustc":5146715175388769116,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[7456601812775390106,"build_script_build",false,18298364927518652449],[2362109531028465383,"build_script_main",false,16865358153242058591]],"local":[{"RerunIfEnvChanged":{"var":"AWS_LC_RS_DISABLE_SLOW_TESTS","val":null}}],"rustflags":[],"config":0,"compile_kind":0}
